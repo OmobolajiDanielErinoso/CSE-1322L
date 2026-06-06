@@ -1,0 +1,12 @@
+---
+:id: 222321429
+:submitters:
+- :name: Daniel Erinoso
+  :email: oerinos1@students.kennesaw.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-01-12 21:45:46.677640000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-01-12 13:45:46.677640000 Z
+:status: processed
+:score: 100.0
